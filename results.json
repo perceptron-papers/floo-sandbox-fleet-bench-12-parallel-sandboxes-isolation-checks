@@ -1,0 +1,159 @@
+{
+  "org": "floo-org",
+  "app": "perceptron-comparisons-1217",
+  "n": 12,
+  "size": "small (1 vCPU, 512 MiB)",
+  "create_s": [
+    3.465,
+    3.267,
+    2.8,
+    2.925,
+    3.246,
+    2.962,
+    3.721,
+    3.231,
+    3.227,
+    2.959,
+    3.551,
+    3.074
+  ],
+  "create_wall_s": 3.728,
+  "parallel_exec_wall_s": 5.385,
+  "sum_individual_exec_s": 61.056,
+  "rows": [
+    {
+      "i": 0,
+      "exec_wall_s": 5.107,
+      "rc": 0,
+      "stdout": "{\"data\":{\"exit_code\":0,\"stderr\":\"\",\"stdout\":\"{\\\"i\\\": 0, \\\"busy_s\\\": 2.001, \\\"own_file\\\": true, \\\"neighbor_visible\\\": false}\\n\",\"timed_out\":false,\"truncated\":false},\"success\":true}",
+      "stderr": ""
+    },
+    {
+      "i": 1,
+      "exec_wall_s": 5.364,
+      "rc": 0,
+      "stdout": "{\"data\":{\"exit_code\":0,\"stderr\":\"\",\"stdout\":\"{\\\"i\\\": 1, \\\"busy_s\\\": 2.001, \\\"own_file\\\": true, \\\"neighbor_visible\\\": false}\\n\",\"timed_out\":false,\"truncated\":false},\"success\":true}",
+      "stderr": ""
+    },
+    {
+      "i": 2,
+      "exec_wall_s": 5.261,
+      "rc": 0,
+      "stdout": "{\"data\":{\"exit_code\":0,\"stderr\":\"\",\"stdout\":\"{\\\"i\\\": 2, \\\"busy_s\\\": 2.002, \\\"own_file\\\": true, \\\"neighbor_visible\\\": false}\\n\",\"timed_out\":false,\"truncated\":false},\"success\":true}",
+      "stderr": ""
+    },
+    {
+      "i": 3,
+      "exec_wall_s": 4.687,
+      "rc": 0,
+      "stdout": "{\"data\":{\"exit_code\":0,\"stderr\":\"\",\"stdout\":\"{\\\"i\\\": 3, \\\"busy_s\\\": 2.001, \\\"own_file\\\": true, \\\"neighbor_visible\\\": false}\\n\",\"timed_out\":false,\"truncated\":false},\"success\":true}",
+      "stderr": ""
+    },
+    {
+      "i": 4,
+      "exec_wall_s": 4.726,
+      "rc": 0,
+      "stdout": "{\"data\":{\"exit_code\":0,\"stderr\":\"\",\"stdout\":\"{\\\"i\\\": 4, \\\"busy_s\\\": 2.001, \\\"own_file\\\": true, \\\"neighbor_visible\\\": false}\\n\",\"timed_out\":false,\"truncated\":false},\"success\":true}",
+      "stderr": ""
+    },
+    {
+      "i": 5,
+      "exec_wall_s": 5.339,
+      "rc": 0,
+      "stdout": "{\"data\":{\"exit_code\":0,\"stderr\":\"\",\"stdout\":\"{\\\"i\\\": 5, \\\"busy_s\\\": 2.002, \\\"own_file\\\": true, \\\"neighbor_visible\\\": false}\\n\",\"timed_out\":false,\"truncated\":false},\"success\":true}",
+      "stderr": ""
+    },
+    {
+      "i": 6,
+      "exec_wall_s": 5.287,
+      "rc": 0,
+      "stdout": "{\"data\":{\"exit_code\":0,\"stderr\":\"\",\"stdout\":\"{\\\"i\\\": 6, \\\"busy_s\\\": 2.001, \\\"own_file\\\": true, \\\"neighbor_visible\\\": false}\\n\",\"timed_out\":false,\"truncated\":false},\"success\":true}",
+      "stderr": ""
+    },
+    {
+      "i": 7,
+      "exec_wall_s": 4.761,
+      "rc": 0,
+      "stdout": "{\"data\":{\"exit_code\":0,\"stderr\":\"\",\"stdout\":\"{\\\"i\\\": 7, \\\"busy_s\\\": 2.001, \\\"own_file\\\": true, \\\"neighbor_visible\\\": false}\\n\",\"timed_out\":false,\"truncated\":false},\"success\":true}",
+      "stderr": ""
+    },
+    {
+      "i": 8,
+      "exec_wall_s": 4.952,
+      "rc": 0,
+      "stdout": "{\"data\":{\"exit_code\":0,\"stderr\":\"\",\"stdout\":\"{\\\"i\\\": 8, \\\"busy_s\\\": 2.002, \\\"own_file\\\": true, \\\"neighbor_visible\\\": false}\\n\",\"timed_out\":false,\"truncated\":false},\"success\":true}",
+      "stderr": ""
+    },
+    {
+      "i": 9,
+      "exec_wall_s": 4.928,
+      "rc": 0,
+      "stdout": "{\"data\":{\"exit_code\":0,\"stderr\":\"\",\"stdout\":\"{\\\"i\\\": 9, \\\"busy_s\\\": 2.002, \\\"own_file\\\": true, \\\"neighbor_visible\\\": false}\\n\",\"timed_out\":false,\"truncated\":false},\"success\":true}",
+      "stderr": ""
+    },
+    {
+      "i": 10,
+      "exec_wall_s": 5.361,
+      "rc": 0,
+      "stdout": "{\"data\":{\"exit_code\":0,\"stderr\":\"\",\"stdout\":\"{\\\"i\\\": 10, \\\"busy_s\\\": 2.001, \\\"own_file\\\": true, \\\"neighbor_visible\\\": false}\\n\",\"timed_out\":false,\"truncated\":false},\"success\":true}",
+      "stderr": ""
+    },
+    {
+      "i": 11,
+      "exec_wall_s": 5.283,
+      "rc": 0,
+      "stdout": "{\"data\":{\"exit_code\":0,\"stderr\":\"\",\"stdout\":\"{\\\"i\\\": 11, \\\"busy_s\\\": 2.002, \\\"own_file\\\": true, \\\"neighbor_visible\\\": false}\\n\",\"timed_out\":false,\"truncated\":false},\"success\":true}",
+      "stderr": ""
+    }
+  ],
+  "terminate": [
+    {
+      "s": 1.161,
+      "rc": 0
+    },
+    {
+      "s": 1.217,
+      "rc": 0
+    },
+    {
+      "s": 1.255,
+      "rc": 0
+    },
+    {
+      "s": 1.252,
+      "rc": 0
+    },
+    {
+      "s": 1.743,
+      "rc": 0
+    },
+    {
+      "s": 1.218,
+      "rc": 0
+    },
+    {
+      "s": 1.243,
+      "rc": 0
+    },
+    {
+      "s": 1.238,
+      "rc": 0
+    },
+    {
+      "s": 1.259,
+      "rc": 0
+    },
+    {
+      "s": 1.304,
+      "rc": 0
+    },
+    {
+      "s": 1.219,
+      "rc": 0
+    },
+    {
+      "s": 1.168,
+      "rc": 0
+    }
+  ]
+}
